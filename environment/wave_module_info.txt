@@ -1,0 +1,3 @@
+No modules loaded
+
+[exit_code=0]

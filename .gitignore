@@ -1,0 +1,60 @@
+# Python/cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.conda/
+venv/
+env/
+.env
+*.env
+
+# Large datasets and restricted assets
+data/
+datasets/
+neuman/
+NeuMan/
+AMASS/
+amass/
+SMPL/
+smpl/
+models/smpl/
+*.npz
+*.pkl
+
+# HUGS large outputs
+output/
+outputs/
+checkpoints/
+ckpt/
+meshes/
+*.pth
+*.pt
+*.ckpt
+*.ply
+*.mp4
+*.mov
+*.avi
+*.tar
+*.tar.gz
+*.zip
+
+# Large image dumps
+validation/
+val/
+renders/
+*.exr
+
+# Logs/caches
+wandb/
+runs/
+logs/raw/
+*.out
+*.err
+
+# OS/editor
+.DS_Store
+.vscode/

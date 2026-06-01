@@ -1,0 +1,15 @@
+python: 3.9.25 (main, Nov  3 2025, 22:33:05) 
+[GCC 11.2.0]
+torch: 2.4.1
+cuda available: False
+torch cuda: 12.1
+pytorch3d: 0.7.8
+ffmpeg: None
+/WAVE/users2/unix/smadduri/.conda/envs/hugs_fix/lib/python3.9/site-packages/sitecustomize.py:15: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  getattr(np, name)
+/WAVE/users2/unix/smadduri/.conda/envs/hugs_fix/lib/python3.9/site-packages/sitecustomize.py:15: FutureWarning: In the future `np.object` will be defined as the corresponding NumPy scalar.
+  getattr(np, name)
+/WAVE/users2/unix/smadduri/.conda/envs/hugs_fix/lib/python3.9/site-packages/sitecustomize.py:15: FutureWarning: In the future `np.str` will be defined as the corresponding NumPy scalar.
+  getattr(np, name)
+
+[exit_code=0]

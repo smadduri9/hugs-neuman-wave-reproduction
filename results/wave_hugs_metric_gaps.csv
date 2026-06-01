@@ -1,0 +1,7 @@
+sequence,psnr_gap_full_minus_human,ssim_gap_full_minus_human,lpips_gap_human_minus_full,interpretation
+lab,7.075121116638183,0.15251113772392266,0.0766268812119961,Full-scene metric is better than human-crop metric for PSNR/SSIM when gaps are positive; human crop has higher perceptual error when LPIPS gap is positive.
+citron,6.61397425333659,0.16568263371785474,0.03958088656266531,Full-scene metric is better than human-crop metric for PSNR/SSIM when gaps are positive; human crop has higher perceptual error when LPIPS gap is positive.
+seattle,7.261668682098389,0.18443943560123444,0.03470741957426071,Full-scene metric is better than human-crop metric for PSNR/SSIM when gaps are positive; human crop has higher perceptual error when LPIPS gap is positive.
+bike,5.863622474670411,0.1641624748706817,0.04942661747336388,Full-scene metric is better than human-crop metric for PSNR/SSIM when gaps are positive; human crop has higher perceptual error when LPIPS gap is positive.
+jogging,6.165790653228761,0.18521902561187742,0.055928918719291676,Full-scene metric is better than human-crop metric for PSNR/SSIM when gaps are positive; human crop has higher perceptual error when LPIPS gap is positive.
+parkinglot,7.4445695877075195,0.1215859055519104,0.012386221438646317,Full-scene metric is better than human-crop metric for PSNR/SSIM when gaps are positive; human crop has higher perceptual error when LPIPS gap is positive.

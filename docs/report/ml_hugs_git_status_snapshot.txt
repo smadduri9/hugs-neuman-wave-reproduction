@@ -1,0 +1,64 @@
+git status --short --branch
+## main...origin/main
+ M hugs/utils/general.py
+ ? submodules/simple-knn
+?? WAVE_HUGS_FINAL_VERIFICATION_REPORT.md
+?? WAVE_HUGS_LOG_CURVE_AVAILABILITY.md
+?? WAVE_HUGS_STATE_REPORT.md
+?? WAVE_HUGS_VIDEO_FIX_REPORT.md
+?? cfg_files/generated_neuman_official/
+?? encode_final_hugs_videos.sh
+?? encode_real_completed_4seq_videos.sh
+?? env_torch_fixed.txt
+?? hugs/utils/general.py.bak_ffmpeg_20260531_102647
+?? hugs_4seq_view_package.tar.gz
+?? hugs_4seq_view_package/
+?? hugs_download_package/
+?? hugs_download_package_1443487.tar.gz
+?? hugs_final_preview_sheet.jpg
+?? hugs_lab_lbs10_1440613.err
+?? hugs_lab_lbs10_1440613.out
+?? hugs_lowmem_1440628.err
+?? hugs_lowmem_1440628.out
+?? official_downloads/
+?? official_hugs_lab.sbatch
+?? official_hugs_lab_1443487.err
+?? official_hugs_lab_1443487.out
+?? official_hugs_metrics_1443487.csv
+?? official_hugs_neuman_1444637_0.err
+?? official_hugs_neuman_1444637_0.out
+?? official_hugs_neuman_1444637_1.err
+?? official_hugs_neuman_1444637_1.out
+?? official_hugs_neuman_1444637_2.err
+?? official_hugs_neuman_1444637_2.out
+?? official_hugs_neuman_1444637_3.err
+?? official_hugs_neuman_1444637_3.out
+?? official_hugs_neuman_1444637_4.err
+?? official_hugs_neuman_1444637_4.out
+?? official_hugs_neuman_1445719_0.err
+?? official_hugs_neuman_1445719_0.out
+?? official_hugs_neuman_1445719_2.err
+?? official_hugs_neuman_1445719_2.out
+?? official_hugs_neuman_human_scene_array.sbatch
+?? official_hugs_real_completed_4seq_results.tar.gz
+?? official_hugs_real_completed_metrics.csv
+?? official_unpack/
+?? overnight_hugs_lbs0_1440801.err
+?? overnight_hugs_lbs0_1440801.out
+?? overnight_hugs_lbs0_1443454.err
+?? overnight_hugs_lbs0_1443454.out
+?? overnight_hugs_lbs0_lowmem.sbatch
+?? run_hugs_lab_20260511_183932.log
+?? run_hugs_lab_20260511_184149.log
+?? run_hugs_lab_20260511_185545.log
+?? run_hugs_lab_20260511_191134.log
+?? run_hugs_lab_20260511_191547.log
+?? run_hugs_lab_lbs10_20260511_202505.log
+?? thesis_figures_data/
+?? thesis_qualitative_export/
+?? train_hugs_lab_lbs10.sbatch
+?? train_hugs_lab_lowmem.sbatch
+
+git remote -v
+origin	https://github.com/apple/ml-hugs.git (fetch)
+origin	https://github.com/apple/ml-hugs.git (push)

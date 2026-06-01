@@ -1,0 +1,13 @@
+diff --git a/hugs/utils/general.py b/hugs/utils/general.py
+index 3a78f18..64db980 100644
+--- a/hugs/utils/general.py
++++ b/hugs/utils/general.py
+@@ -85,7 +85,7 @@ def find_cfg_diff(default_cfg, cfg, delimiter='_'):
+ 
+ def create_video(img_folder, output_fname, fps=20):
+     os.makedirs(os.path.dirname(output_fname), exist_ok=True)
+-    cmd = f"/usr/bin/ffmpeg -hide_banner -loglevel error -framerate {fps} -pattern_type glob -i '{img_folder}/*.png' \
++    cmd = f"ffmpeg -hide_banner -loglevel error -framerate {fps} -pattern_type glob -i '{img_folder}/*.png' \
+         -vf \"pad=ceil(iw/2)*2:ceil(ih/2)*2\" \
+             -c:v libx264 -pix_fmt yuv420p {output_fname} -y"
+     logger.info(f"Video is saved under {output_fname}")
